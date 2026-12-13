@@ -931,11 +931,11 @@ body:not(.active-mobile-menu) .navbar .menu-item:hover .dropdown-links {
 .footer .footer-note {
     display: block;
     margin-top: 40px;
-    padding-top: 16px;
-    border-top: 1px solid rgba(0, 0, 0, 0.2);
 }
 
 .footer .footer-note p {
+    padding-top: 16px;
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
     font-size: 0.75rem;
     line-height: 1.5;
     color: var(--text-color);
