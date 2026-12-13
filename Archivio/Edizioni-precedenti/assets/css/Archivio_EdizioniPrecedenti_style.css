@@ -941,3 +941,28 @@ body:not(.active-mobile-menu) .navbar .menu-item:hover .dropdown-links {
     color: var(--text-color);
     opacity: 0.6;
 }
+
+/* Spazio tra header e titolo di pagina: fisso e uguale in tutte le pagine
+   (altezza dell'header + spazio) */
+.page-title-section {
+    min-height: 0;
+    padding-top: 172px; /* 122 header + 50 */
+}
+
+.page-title-content {
+    margin-top: 0;
+}
+
+@media screen and (max-width: 1200px) {
+    .page-title-section {
+        min-height: 0;
+        padding-top: 131px; /* 91 header + 40 */
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .page-title-section {
+        min-height: 0;
+        padding-top: 123px; /* 91 header + 32 */
+    }
+}
