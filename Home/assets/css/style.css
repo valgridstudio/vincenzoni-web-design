@@ -102,12 +102,12 @@ button:hover {
     max-width: 170px;
 }
 
-.site-header .logo-link .logo-image.white,
-.site-header.scrolled .logo-link .logo-image.black {
+/* Home: la foto è scura, logo sempre bianco */
+.site-header .logo-link .logo-image.black {
     display: none;
 }
 
-.site-header.scrolled .logo-link .logo-image.white {
+.site-header .logo-link .logo-image.white {
     display: block;
 }
 
@@ -196,7 +196,7 @@ body:not(.active-mobile-menu) .navbar .menu-item:hover .dropdown-links {
     background: none;
     padding: 0;
     display: none;
-    color: var(--text-color);
+    color: var(--white-color);
     font-size: var(--font-size-xl);
 }
 
@@ -212,10 +212,13 @@ body:not(.active-mobile-menu) .navbar .menu-item:hover .dropdown-links {
 
 /* Styles for the hero section */
 .hero-section {
-    min-height: 100vh;
+    display: flex;
+    /* altezza proporzionale alla foto (1757 x 1070), mai oltre lo schermo */
+    height: min(100vh, calc(100vw * 1070 / 1757));
+    min-height: 360px;
     background: url("../images/Signore_e_signori.jpg");
     background-size: cover;
-    background-position: center;
+    background-position: center top;
 }
 
 .hero-section .hero-image {
@@ -236,9 +239,9 @@ body:not(.active-mobile-menu) .navbar .menu-item:hover .dropdown-links {
 /* Styles for content within hero section */
 .hero-section .section-content {
     display: flex;
+    width: 100%;
     padding-bottom: 50px;
     align-items: flex-end;
-    min-height: 100vh;
 }
 
 /* Styles for section and card title within section */
@@ -592,38 +595,8 @@ body:not(.active-mobile-menu) .navbar .menu-item:hover .dropdown-links {
         padding: 0 27px;
     }
 
-    .site-header .logo-link .logo-image.black,
-    .site-header.scrolled .logo-link .logo-image.white {
-        display: none;
-    }
-
-    .site-header .logo-link .logo-image.white,
-    .site-header.scrolled .logo-link .logo-image.white {
-        display: block;
-    }
-
-    .navbar .menu-toggler {
-        color: var(--white-color);
-    }
-
-    .hero-section {
-        background: none;
-    }
-
-    .hero-section .hero-image {
-        display: block;
-    }
-
-    .hero-section,
     .hero-section .section-content {
-        min-height: 100%;
-        padding-bottom: 0;
-        position: relative;
-    }
-
-    .hero-section .section-content {
-        position: absolute;
-        bottom: 20px;
+        padding-bottom: 24px;
     }
 
     .hero-section .content-wrapper .hero-button {
