@@ -102,12 +102,12 @@ button:hover {
     max-width: 170px;
 }
 
-/* Home: la foto è scura, logo sempre bianco */
-.site-header .logo-link .logo-image.black {
+.site-header .logo-link .logo-image.white,
+.site-header.scrolled .logo-link .logo-image.black {
     display: none;
 }
 
-.site-header .logo-link .logo-image.white {
+.site-header.scrolled .logo-link .logo-image.white {
     display: block;
 }
 
